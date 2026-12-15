@@ -19,7 +19,9 @@
     {
       "question": "Wie lang ist Georgs Duolingo-Streak?",
       "unit": "Tage",
-      "_todo": "Antwort fehlt – sonst live am Handy ablesen"
+      "answer": 3843,
+      "image": "calendar",
+      "info": "Das sind über 10 ½ Jahre – jeden Tag ohne Pause!"
     },
     {
       "question": "Wie viele Kilometer fährt Silas im Jahr zur Arbeit (ohne Dienstreisen)?",
