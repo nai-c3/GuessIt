@@ -70,6 +70,16 @@ Eine Frage schließt automatisch, sobald alle verbundenen Spieler geantwortet ha
 
 ## Fragen bearbeiten – `questions.json`
 
+**Mehrere Feiern:** `questions.json` ist die aktuelle Runde (Freundesweihnachtsfeier 2026). Die C3-Fragen liegen in `questions-c3.json`. Eine andere Datei startest du mit `QUESTIONS_FILE=questions-c3.json npm start`, auf Render als Umgebungsvariable `QUESTIONS_FILE`.
+
+Oben in der Datei stehen Name und Datum der Feier. Sie erscheinen in der Lobby und auf dem Anmeldebildschirm, ein leeres Datum wird ausgeblendet:
+
+```json
+{ "event": { "name": "Freundesweihnachtsfeier 2026", "date": "" }, "hideLeaderboardFrom": 10, "questions": [ … ] }
+```
+
+Eine Frage **ohne `answer`** wird automatisch zur Live-Frage: Du trägst die Antwort am Abend auf der Leinwand ein.
+
 ```json
 { "question": "Wie hoch ist der Kölner Dom?", "answer": 157, "unit": "Meter", "time": 30, "info": "Optionaler Zusatztext bei der Auflösung" }
 ```

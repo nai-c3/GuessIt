@@ -1,20 +1,108 @@
 {
-  "hideLeaderboardFrom": 11,
+  "event": {
+    "name": "Freundesweihnachtsfeier 2026",
+    "date": ""
+  },
+  "hideLeaderboardFrom": 10,
   "questions": [
-    { "question": "Wie viele Kilogramm Kaffee hat C3 2026 verbraucht?", "answer": 80, "unit": "kg", "image": "coffee" },
-    { "question": "Wie viele Nachrichten wurden 2026 bei C3 über Teams verschickt?", "answer": 1020000, "unit": "Nachrichten", "image": "typewriter" },
-    { "question": "Wie viele Sekunden benötigt XY, um herauszufinden, was die Aufgabe ist?", "live": true, "unit": "Sekunden", "image": "magnifier" },
-    { "question": "Wie viele Weihnachtsbäume sammelt die BSR jedes Jahr ein?", "answer": 350000, "unit": "Bäume", "image": "oldtrees" },
-    { "question": "Wie viele Kilometer Luftlinie liegen zwischen dem Brandenburger Tor und dem Nordpol?", "answer": 4170, "unit": "km", "image": "globe", "info": "Das Brandenburger Tor liegt auf 52,5° Nord – bis zum Pol sind es 37,5 Breitengrade à rund 111 km." },
-    { "question": "Wie viele Teams-Meetings gab es 2026 bei C3?", "answer": 29990, "unit": "Meetings", "image": "telephone" },
-    { "question": "Wie viel Speicherplatz belegt C3 in der Box?", "answer": 1200, "unit": "TB", "image": "floppy", "info": "1.200 Terabyte – also 1,2 Petabyte." },
-    { "question": "Wie viele kleine Dominosteine passen in den Mund von XY?", "live": true, "unit": "Dominosteine", "image": "dominos" },
-    { "question": "Wie viele IT-Tickets wurden 2026 eröffnet?", "answer": 1271, "unit": "Tickets", "image": "computer" },
-    { "question": "Wie viele Ausgaben vom Y-Magazin hat C3 seit Mai 2009 produziert, Sonderausgaben eingeschlossen?", "answer": 134, "unit": "Ausgaben", "image": "magazines", "info": "Darunter eine englische Übersetzung. Die erste Ausgabe erschien im Mai 2009." },
-    { "question": "Wie viele Geschenke bekommt man im Lied „The Twelve Days of Christmas“ insgesamt?", "answer": 364, "unit": "Geschenke", "image": "presents", "info": "1 + 3 + 6 + 10 + … + 78 = 364 – fast eins für jeden Tag im Jahr." },
-    { "question": "Wie viele Sekunden braucht XY, um eine verknotete Lichterkette zu entwirren?", "live": true, "unit": "Sekunden", "image": "lights" },
-    { "question": "Wie viele E-Mails wurden 2026 bei C3 verschickt?", "answer": 335000, "unit": "E-Mails", "image": "envelopes" },
-    { "question": "Wie viele Culture-Calendar-Events gab es 2026?", "answer": 34, "unit": "Events", "image": "calendar" },
-    { "question": "Wie viele übereinandergestapelte Weihnachtsbäume (je 2,2 m) braucht man, um die Höhe des C3-Gebäudes in Berlin zu erreichen?", "answer": 12, "unit": "Bäume", "image": "building", "info": "Das Gebäude ist 24,716 m hoch: 24,716 ÷ 2,2 = 11,2. Mit 11 Bäumen fehlen noch gut 50 cm – erst der 12. reicht bis oben." }
+    {
+      "question": "Frage für Antonia – kommt noch",
+      "unit": "",
+      "_todo": "Antonia: Niki hat gefragt"
+    },
+    {
+      "question": "Wie viele Operationen hat Flo im Jahr 2026 gemacht?",
+      "answer": 823,
+      "unit": "Operationen",
+      "image": "surgery"
+    },
+    {
+      "question": "Wie lang ist Georgs Duolingo-Streak?",
+      "unit": "Tage",
+      "_todo": "Antwort fehlt – sonst live am Handy ablesen"
+    },
+    {
+      "question": "Wie viele Kilometer fährt Silas im Jahr zur Arbeit (ohne Dienstreisen)?",
+      "answer": 11178,
+      "unit": "km",
+      "image": "speedometer"
+    },
+    {
+      "question": "LIVE mit den Kindern: Wie viele unterschiedliche Tiere zählen alle Kinder zusammen in 60 Sekunden auf?",
+      "live": true,
+      "unit": "Tiere",
+      "image": "toyanimals"
+    },
+    {
+      "question": "Wie viele Stunden hat Simon CS2 gezockt?",
+      "answer": 7226,
+      "unit": "Stunden",
+      "image": "joystick",
+      "_todo": "Steht unter Archil – Frage wirklich zu Simon?"
+    },
+    {
+      "question": "Wie viele Minuten dauern alle bisher veröffentlichten Folgen von Annas Podcast „Wir schaffen es doch.“ zusammen?",
+      "answer": 994,
+      "unit": "Minuten",
+      "image": "microphone"
+    },
+    {
+      "question": "Frage für Florian Kern – kommt noch",
+      "unit": "",
+      "_todo": "Florian Kern: Niklas hat angefragt"
+    },
+    {
+      "question": "Wie oft entsperrt Thommy sein Handy pro Tag?",
+      "answer": 138,
+      "unit": "Mal",
+      "image": "padlock"
+    },
+    {
+      "question": "LIVE mit den Kindern: Wie viele Kinder und Erwachsene passen auf eine ausgeklappte Zeitung?",
+      "live": true,
+      "unit": "Personen",
+      "image": "newspaper"
+    },
+    {
+      "question": "Wie viele Auftritte hatte Simon mit seiner Band Grand Solitude?",
+      "answer": 5,
+      "unit": "Auftritte",
+      "image": "guitar"
+    },
+    {
+      "question": "Frage für Niki – kommt noch",
+      "unit": "",
+      "_todo": "Niki: Frage und Antwort fehlen"
+    },
+    {
+      "question": "Seit wie vielen Tagen lebt Lesya in Deutschland?",
+      "answer": 11494,
+      "unit": "Tage",
+      "image": "suitcase",
+      "_todo": "11.494 gilt nur für einen Stichtag – auf Feiertag umrechnen"
+    },
+    {
+      "question": "Wie viele Nächte hat Dustin 2026 in Hotels verbracht?",
+      "answer": 160,
+      "unit": "Nächte",
+      "image": "hotelkey"
+    },
+    {
+      "question": "LIVE mit den Kindern: Wie viele Zentimeter groß sind alle Kinder zusammengerechnet?",
+      "live": true,
+      "unit": "cm",
+      "image": "tape"
+    },
+    {
+      "question": "Wie viele Kameras besitzt Niklas?",
+      "answer": 22,
+      "unit": "Kameras",
+      "image": "camera"
+    },
+    {
+      "question": "Wie lang sind Annettes Haare?",
+      "unit": "cm",
+      "_todo": "Antwort angefragt – sonst live messen"
+    }
   ]
 }

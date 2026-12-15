@@ -25,12 +25,14 @@ const PLACE_BONUS = [300, 200, 100];// Bonus für die drei nächsten Schätzunge
 const MAX_NAME_LEN = 20;
 
 let HIDE_LEADERBOARD_FROM = 0;      // ab dieser Frage (1-basiert) kein Zwischenstand mehr, 0 = immer zeigen
+let EVENT = { name: '', date: '' }; // Name und Datum der Feier (aus questions.json)
 const questions = loadQuestions();
 
 function loadQuestions() {
   const raw = JSON.parse(fs.readFileSync(QUESTIONS_FILE, 'utf8'));
   const list = Array.isArray(raw) ? raw : raw.questions;
   if (!Array.isArray(raw) && raw.hideLeaderboardFrom) HIDE_LEADERBOARD_FROM = Number(raw.hideLeaderboardFrom) || 0;
+  if (!Array.isArray(raw) && raw.event) EVENT = { name: String(raw.event.name || ''), date: String(raw.event.date || '') };
   if (!Array.isArray(list) || list.length === 0) throw new Error('questions.json enthält keine Fragen');
   return list.map((q, i) => {
     const live = q.live === true || q.answer == null;
@@ -259,6 +261,7 @@ function hostState() {
     total: questions.length,
     deadline: game.deadline,
     hideLeaderboardFrom: HIDE_LEADERBOARD_FROM,
+    event: EVENT,
     now: Date.now(),
     question: questionPublic(showAnswer),
     answeredCount: game.answers.size,
@@ -281,6 +284,7 @@ function playerState(p) {
     total: questions.length,
     deadline: game.deadline,
     hideLeaderboardFrom: HIDE_LEADERBOARD_FROM,
+    event: EVENT,
     now: Date.now(),
     question: questionPublic(showAnswer),
     me: {
@@ -338,7 +342,7 @@ function joinUrl(req) {
 }
 
 app.get('/api/info', (req, res) => {
-  res.json({ joinUrl: joinUrl(req), total: questions.length });
+  res.json({ joinUrl: joinUrl(req), total: questions.length, event: EVENT });
 });
 
 app.get('/qr.svg', async (req, res) => {

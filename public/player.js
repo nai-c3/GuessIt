@@ -16,6 +16,14 @@
     clear() { try { localStorage.removeItem('guessit:id'); } catch { /* egal */ } },
   };
 
+  // Name der Feier für den Anmeldebildschirm
+  let eventName = '';
+  fetch('/api/info').then((r) => r.json()).then((info) => {
+    eventName = (info.event && info.event.name) || '';
+    const t = document.getElementById('eventTag');
+    if (t && eventName) t.textContent = `Das Schätzspiel der ${eventName}`;
+  }).catch(() => {});
+
   const socket = io({ transports: ['websocket', 'polling'] });
   let myId = store.get();
   let state = null;
@@ -59,7 +67,8 @@
     progress.classList.add('hidden');
     const logo = el('div', 'logo hero-logo');
     logo.appendChild(blobLogo());
-    const tag = el('p', 'tagline wide', 'Das Schätzspiel der C3 Xmas Party');
+    const tag = el('p', 'tagline wide', eventName ? `Das Schätzspiel der ${eventName}` : 'Das große Schätzspiel');
+    tag.id = 'eventTag';
     tag.style.color = 'var(--red)';
 
     const form = el('form', 'card');
@@ -142,7 +151,7 @@
     const howto = el('div', 'card');
     howto.innerHTML = `
       <div class="kicker" style="margin-bottom:8px">So geht's</div>
-      <p class="muted" style="line-height:1.5">Schätze bei jeder Frage eine Zahl. Je näher du dran bist, desto mehr Punkte – die drei besten Schätzungen bekommen einen Bonus. Bis Frage 10 zeigt die Leinwand nach jeder Runde den Zwischenstand – danach bleibt es bis zum Finale geheim.</p>`;
+      <p class="muted" style="line-height:1.5">Schätze bei jeder Frage eine Zahl. Je näher du dran bist, desto mehr Punkte – die drei besten Schätzungen bekommen einen Bonus. ${state.hideLeaderboardFrom ? `Bis Frage ${state.hideLeaderboardFrom - 1} zeigt die Leinwand nach jeder Runde den Zwischenstand – danach bleibt es bis zum Finale geheim.` : 'Die Leinwand zeigt nach jeder Runde den Zwischenstand.'}</p>`;
     setView('lobby', [card, dots, info, howto]);
     updateLobby();
   }

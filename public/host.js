@@ -177,11 +177,12 @@
     left.style.position = 'relative';
     const logo = el('div', 'logo big-logo');
     logo.appendChild(blobLogo());
-    const sub = el('div', 'sub', 'Das Schätzspiel der C3 Xmas Party');
-    const date = el('div', 'date-line', '02.12.2026');
+    const ev = state.event || {};
+    const sub = el('div', 'sub', ev.name ? `Das Schätzspiel der ${ev.name}` : 'Das große Schätzspiel');
+    const date = ev.date ? el('div', 'date-line', ev.date) : null;
     const url = el('div', 'url', joinUrl ? prettyUrl(joinUrl) : '');
     url.id = 'joinUrl';
-    left.append(deco('jar'), logo, sub, date, url);
+    left.append(...[deco('jar'), logo, sub, date, url].filter(Boolean));
 
     const qrCol = el('div', 'qr-col');
     const qr = el('div', 'qr-card');
