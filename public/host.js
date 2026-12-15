@@ -239,7 +239,7 @@
     head.append(el('div', 'h-kicker', `Frage ${state.qIndex + 1} von ${state.total}`));
     const center = el('div', 'q-center');
     center.append(el('div', 'h-title', q.question));
-    if (q.unit) center.append(el('div', 'unit', `Antwort in ${q.unit}`));
+    if (q.unit) center.append(el('div', 'unit', q.unit));
 
     const bottom = el('div', 'q-bottom');
     const answered = el('div', 'answered');

@@ -11,7 +11,7 @@
       "_todo": "Antonia: Niki hat gefragt"
     },
     {
-      "question": "Wie viele Operationen hat Flo im Jahr 2026 gemacht?",
+      "question": "Wie viele Operationen hat Flo Krüger im Jahr 2026 gemacht?",
       "answer": 823,
       "unit": "Operationen",
       "image": "surgery"
@@ -34,7 +34,7 @@
       "image": "toyanimals"
     },
     {
-      "question": "Wie viele Stunden hat Archil CS2 gezockt?",
+      "question": "Wie viele Stunden hat Archil insgesamt CS2 gezockt?",
       "answer": 7226,
       "unit": "Stunden",
       "image": "joystick"
@@ -53,7 +53,7 @@
     {
       "question": "Wie oft entsperrt Thommy sein Handy pro Tag?",
       "answer": 138,
-      "unit": "Mal",
+      "unit": "Entsperrungen",
       "image": "padlock"
     },
     {
@@ -63,7 +63,7 @@
       "image": "newspaper"
     },
     {
-      "question": "Wie viele Auftritte hatte Simon mit seiner Band Grand Solitude?",
+      "question": "Wie viele Auftritte hatte Simon mit seiner Band „Grand Solitude“?",
       "answer": 5,
       "unit": "Auftritte",
       "image": "guitar"
@@ -86,7 +86,7 @@
       "image": "hotelkey"
     },
     {
-      "question": "LIVE mit den Kindern: Wie viele Zentimeter groß sind alle Kinder zusammengerechnet?",
+      "question": "LIVE mit den Kindern: Wie groß sind alle Kinder zusammengerechnet?",
       "live": true,
       "unit": "cm",
       "image": "tape"

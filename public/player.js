@@ -188,7 +188,7 @@
     const input = el('input', 'input big');
     Object.assign(input, { type: 'text', inputMode: 'decimal', autocomplete: 'off', placeholder: 'Schätzung', enterKeyHint: 'send' });
     if (state.me.answer != null) input.value = String(state.me.answer).replace('.', ',');
-    const unit = el('div', 'unit-hint', q.unit ? `in ${q.unit}` : '');
+    const unit = el('div', 'unit-hint', q.unit || '');
     const preview = el('div', 'preview', '');
     const err = el('p', 'error', '');
     const btn = el('button', 'btn block', 'Abschicken');
