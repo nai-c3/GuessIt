@@ -1,7 +1,7 @@
 {
   "event": {
     "name": "Freundesweihnachtsfeier 2026",
-    "date": ""
+    "date": "19.12.2026"
   },
   "hideLeaderboardFrom": 10,
   "questions": [
@@ -34,11 +34,10 @@
       "image": "toyanimals"
     },
     {
-      "question": "Wie viele Stunden hat Simon CS2 gezockt?",
+      "question": "Wie viele Stunden hat Archil CS2 gezockt?",
       "answer": 7226,
       "unit": "Stunden",
-      "image": "joystick",
-      "_todo": "Steht unter Archil – Frage wirklich zu Simon?"
+      "image": "joystick"
     },
     {
       "question": "Wie viele Minuten dauern alle bisher veröffentlichten Folgen von Annas Podcast „Wir schaffen es doch.“ zusammen?",
@@ -78,8 +77,7 @@
       "question": "Seit wie vielen Tagen lebt Lesya in Deutschland?",
       "answer": 11494,
       "unit": "Tage",
-      "image": "suitcase",
-      "_todo": "11.494 gilt nur für einen Stichtag – auf Feiertag umrechnen"
+      "image": "suitcase"
     },
     {
       "question": "Wie viele Nächte hat Dustin 2026 in Hotels verbracht?",
