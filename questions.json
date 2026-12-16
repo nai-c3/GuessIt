@@ -6,9 +6,12 @@
   "hideLeaderboardFrom": 10,
   "questions": [
     {
-      "question": "Frage für Antonia – kommt noch",
+      "question": "Seit welchem Jahr nutzt Antonia ihre aktuelle Handynummer?",
+      "answer": 2004,
+      "format": "year",
+      "maxDeviation": 15,
       "unit": "",
-      "_todo": "Antonia: Niki hat gefragt"
+      "image": "oldphone"
     },
     {
       "question": "Wie viele Operationen hat Flo Krüger im Jahr 2026 gemacht?",
@@ -48,9 +51,11 @@
       "image": "microphone"
     },
     {
-      "question": "Frage für Florian Kern – kommt noch",
-      "unit": "",
-      "_todo": "Florian Kern: Niklas hat angefragt"
+      "question": "Wie viele graue Haare hat Florian Kern auf dem Kopf?",
+      "answer": 27500,
+      "unit": "graue Haare",
+      "image": "comb",
+      "info": "Laut Fotoanalyse von ChatGPT – ohne Gewähr."
     },
     {
       "question": "Wie oft entsperrt Thommy sein Handy pro Tag?",
@@ -71,9 +76,10 @@
       "image": "guitar"
     },
     {
-      "question": "Frage für Niki – kommt noch",
-      "unit": "",
-      "_todo": "Niki: Frage und Antwort fehlen"
+      "question": "Wie viele Spulen Nähgarn hat Niki zu Hause?",
+      "answer": 47,
+      "unit": "Spulen",
+      "image": "thread"
     },
     {
       "question": "Seit wie vielen Tagen lebt Lesya in Deutschland?",
