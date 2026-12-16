@@ -59,6 +59,7 @@ Handys, deren Bildschirm sich sperrt, verbinden sich automatisch wieder und beha
 |---|---|
 | Leertaste / → / Enter | Weiter: Start → Frage → Auflösung → Zwischenstand → … → Finale |
 | `+15 s` | mehr Zeit für die aktuelle Frage |
+| ← / „Zurück zur Schätzrunde“ | Live-Frage zu früh geschlossen? Öffnet sie wieder, bevor du das Ergebnis einträgst. Abgegebene Schätzungen bleiben erhalten. |
 | F | Vollbild |
 | M | Ton an/aus |
 | ☰ Menü | Live-Antwort korrigieren, Finale wiederholen, neues Spiel, alles zurücksetzen |

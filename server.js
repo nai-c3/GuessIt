@@ -69,6 +69,7 @@ const game = {
   players: new Map(),   // playerId -> { id, name, score, prevScore, prevRank, rank, sockets:Set }
 };
 let timer = null;
+let round = 0; // zählt jedes Öffnen einer Frage – verhindert, dass ein altes Auto-Schließen eine wieder geöffnete Frage trifft
 
 // Frage inkl. live eingetragener Antwort
 function currentQ() {
@@ -144,6 +145,7 @@ function clearTimer() {
 
 function startQuestion(index) {
   clearTimer();
+  round++;
   game.qIndex = index;
   game.phase = 'question';
   game.answers = new Map();
@@ -184,6 +186,17 @@ function setLiveAnswer(value) {
   game.liveAnswers.set(game.qIndex, value);
   evaluate();
   game.phase = 'reveal';
+  broadcast();
+  return null;
+}
+
+// Live-Frage wurde zu früh geschlossen: zurück in die Schätzrunde, Schätzungen bleiben erhalten
+function reopenQuestion() {
+  if (game.phase !== 'awaiting') return 'Nur möglich, solange die Live-Antwort noch nicht eingetragen ist.';
+  clearTimer();
+  round++;
+  game.phase = 'question';
+  game.deadline = null;
   broadcast();
   return null;
 }
@@ -397,6 +410,11 @@ io.on('connection', (socket) => {
     const err = setLiveAnswer(Number(value));
     ack?.(err ? { ok: false, error: err } : { ok: true });
   });
+  socket.on('host:reopen', (_, ack) => {
+    if (!socket.data.isHost) return ack?.({ ok: false });
+    const err = reopenQuestion();
+    ack?.(err ? { ok: false, error: err } : { ok: true });
+  });
   socket.on('host:addTime', hostOnly((sec) => {
     if (game.phase !== 'question' || !game.deadline) return;
     clearTimer();
@@ -440,8 +458,8 @@ io.on('connection', (socket) => {
     // Alle verbundenen Spieler haben geantwortet -> Frage automatisch schließen
     const online = [...game.players.values()].filter((p) => p.sockets.size > 0);
     if (online.length > 0 && online.every((p) => game.answers.has(p.id))) {
-      const q = game.qIndex;
-      setTimeout(() => { if (game.qIndex === q) closeQuestion(); }, 1200);
+      const r = round;
+      setTimeout(() => { if (round === r) closeQuestion(); }, 1200);
     }
     broadcast();
   });

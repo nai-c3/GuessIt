@@ -58,6 +58,7 @@
   // -------------------------------------------------------------------------
   // Steuerung
   // -------------------------------------------------------------------------
+  function reopen() { socket.emit('host:reopen', null, (res) => { if (res && !res.ok) alert(res.error); }); }
   function next() { sound.unlock(); socket.emit('host:next'); }
   nextBtn.addEventListener('click', next);
   addTimeBtn.addEventListener('click', () => socket.emit('host:addTime', 15));
@@ -89,6 +90,7 @@
   document.addEventListener('keydown', (e) => {
     if (e.target.tagName === 'INPUT') return;
     if (e.key === ' ' || e.key === 'ArrowRight' || e.key === 'Enter') { e.preventDefault(); next(); }
+    else if (e.key === 'ArrowLeft' && state && state.phase === 'awaiting') { e.preventDefault(); reopen(); }
     else if (e.key === 'f' || e.key === 'F') toggleFullscreen();
     else if (e.key === 'm' || e.key === 'M') toggleSound();
   });
@@ -303,7 +305,11 @@
     const err = el('div', 'error', '');
     const row = el('div', 'live-row');
     row.append(input, unit, btn);
-    form.append(el('div', 'live-label', 'Richtige Antwort eintragen'), row, err);
+    const back = el('button', 'btn ghost back-btn', '← Zurück zur Schätzrunde');
+    back.type = 'button';
+    back.title = 'Frage wieder öffnen, damit alle noch schätzen können (Pfeiltaste ←)';
+    back.addEventListener('click', reopen);
+    form.append(el('div', 'live-label', 'Richtige Antwort eintragen'), row, err, back);
     form.addEventListener('submit', (e) => {
       e.preventDefault();
       sound.unlock();

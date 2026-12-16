@@ -82,6 +82,7 @@ body.host { overflow: hidden; height: 100vh; }
 .live-row .input { width: min(26vw, 500px); }
 .live-unit { font-family: var(--display); font-stretch: 125%; text-transform: uppercase; font-weight: 800; color: var(--blue); font-size: clamp(16px, 1.5vw, 32px); }
 .live-row .btn { font-size: clamp(15px, 1.3vw, 26px); padding: 2vh 2vw; }
+.live-form .back-btn { margin-top: 1.6vh; font-size: clamp(12px, 1vw, 20px); padding: 1.2vh 1.4vw; }
 
 /* ---- Auflösung ----------------------------------------------------------- */
 .reveal-scene { display: grid; grid-template-rows: auto auto 1fr; gap: 2.6vh; height: 100%; }
